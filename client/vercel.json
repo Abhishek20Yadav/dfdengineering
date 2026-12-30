@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://dfdengineering-7m22.onrender.com/api/:path*"
+    }
+  ]
+}
